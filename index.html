@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" id="mainHtml">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Habbuşalpha Systems | Premium AI Ecosystem</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;700;900&family=Outfit:wght@300;400;700;900&display=swap');
+        
+        :root { --accent: #3b82f6; --bg: #010204; }
+        body { font-family: 'Cairo', sans-serif; background-color: var(--bg); color: #ffffff; scroll-behavior: smooth; margin: 0; }
+        .en { font-family: 'Outfit', sans-serif; }
+        
+        /* Alpha-Flow Animation & Glow */
+        .headline { font-size: clamp(1.8rem, 6vw, 4.2rem); font-weight: 900; line-height: 1.1; letter-spacing: -0.01em; }
+        .glow-text { background: linear-gradient(180deg, #fff 40%, #3b82f6 100%); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+        
+        .alpha-card { background: rgba(255, 255, 255, 0.01); border: 1px solid rgba(255, 255, 255, 0.05); padding: 50px; border-radius: 40px; transition: 0.6s cubic-bezier(0.22, 1, 0.36, 1); position: relative; overflow: hidden; }
+        .alpha-card:hover { border-color: var(--accent); background: rgba(59, 130, 246, 0.03); transform: translateY(-10px); }
+        .alpha-card::after { content: ""; position: absolute; top: -50%; left: -50%; width: 200%; height: 200%; background: radial-gradient(circle, rgba(59,130,246,0.05) 0%, transparent 70%); opacity: 0; transition: 0.5s; }
+        .alpha-card:hover::after { opacity: 1; }
+
+        .btn-premium { background: linear-gradient(90deg, #1d4ed8, #3b82f6); box-shadow: 0 15px 30px rgba(59, 130, 246, 0.3); border-radius: 100px; transition: 0.4s; position: relative; z-index: 1; }
+        .btn-premium:hover { transform: scale(1.05); box-shadow: 0 20px 50px rgba(59, 130, 246, 0.5); }
+
+        .status-pill { background: rgba(255, 255, 255, 0.05); border: 1px solid rgba(255, 255, 255, 0.1); padding: 6px 16px; border-radius: 100px; font-size: 0.75rem; font-weight: 700; color: #60a5fa; }
+        
+        .wa-float { position: fixed; bottom: 35px; left: 35px; z-index: 999; background: #25d366; width: 68px; height: 68px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 32px; box-shadow: 0 10px 40px rgba(37, 211, 102, 0.3); }
+    </style>
+</head>
+<body>
+
+    <a href="https://wa.me/905016640020" target="_blank" class="wa-float">
+        <i class="fa-brands fa-whatsapp text-white"></i>
+    </a>
+
+    <nav class="fixed w-full z-50 px-8 py-6 border-b border-white/5 backdrop-blur-3xl">
+        <div class="max-w-7xl mx-auto flex justify-between items-center flex-row-reverse">
+            <div class="text-2xl font-black en tracking-tighter">HABBUŞALPHA <span class="text-blue-500">SYSTEMS</span></div>
+            <div class="flex items-center gap-6 flex-row-reverse">
+                <div class="status-pill en">ALPHA-CORE v2.0</div>
+                <div class="hidden md:flex gap-4">
+                    <button onclick="changeLang('en')" class="en text-xs opacity-50 hover:opacity-100 transition">EN</button>
+                    <button onclick="changeLang('ar')" class="text-xs opacity-50 hover:opacity-100 transition">AR</button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <section class="min-h-screen flex flex-col justify-center items-center px-6 pt-24 text-center">
+        <div class="absolute w-[600px] h-[600px] bg-blue-600/5 blur-[150px] rounded-full -z-10"></div>
+        
+        <div class="mb-8 border border-blue-500/20 px-6 py-2 rounded-full inline-block">
+            <span class="text-blue-400 text-xs font-black tracking-[0.3em] uppercase">نظام ذكاء اصطناعي مغلق النطاق</span>
+        </div>
+
+        <h1 id="heroH" class="headline glow-text mb-8">
+            لا تكتفِ بالتواجد الرقمي.. <br>امتلك نظاماً يعمل بالنيابة عنك
+        </h1>
+        
+        <p id="heroP" class="text-gray-500 text-xl md:text-2xl max-w-3xl mb-14 leading-relaxed font-light">
+            Habbuşalpha Systems هو المحرك السري خلف أسرع الشركات نمواً في الخليج. نحن نبني كيانات رقمية ذاتية الإدارة تضاعف أرباحك بعشرة أضعاف.
+        </p>
+
+        <div class="flex flex-col md:flex-row gap-6">
+            <a href="https://wa.me/905016640020" class="btn-premium px-14 py-5 text-xl font-black uppercase">احجز مقعدك في النخبة</a>
+            <a href="#core" class="px-14 py-5 border border-white/10 rounded-full text-xl font-black uppercase hover:bg-white/5 transition">رؤية المحرك</a>
+        </div>
+    </section>
+
+    <section id="core" class="py-32 px-8">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center mb-20">
+                <h2 class="text-4xl md:text-6xl font-black mb-4">نظام "Alpha-Flow™" الموحد</h2>
+                <p class="text-gray-600 en tracking-widest uppercase">The Invisible Architecture of Success</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <div class="alpha-card">
+                    <div class="text-blue-500 mb-6 text-4xl"><i class="fa-solid fa-atom"></i></div>
+                    <h3 class="text-2xl font-black mb-4 italic">المحرك الذهني الفريد</h3>
+                    <p class="text-gray-500 leading-relaxed italic">خوارزمية حصرية لا تتوفر في أي مكان آخر، تحلل سلوك العميل في ثوانٍ وتتخذ القرار البيعي المناسب بدلاً منك.</p>
+                </div>
+                <div class="alpha-card">
+                    <div class="text-blue-500 mb-6 text-4xl"><i class="fa-solid fa-hand-holding-heart"></i></div>
+                    <h3 class="text-2xl font-black mb-4 italic">التكامل السيادي الكامل</h3>
+                    <p class="text-gray-400 leading-relaxed italic">نحن نقوم ببناء، تشغيل، وصيانة كل شيء. دورك الوحيد هو مراقبة لوحة التحكم بينما تنمو أرقامك تلقائياً.</p>
+                </div>
+                <div class="alpha-card">
+                    <div class="text-blue-500 mb-6 text-4xl"><i class="fa-solid fa-shield-virus"></i></div>
+                    <h3 class="text-2xl font-black mb-4 italic">بروتوكول الأمان المالي</h3>
+                    <p class="text-gray-500 leading-relaxed italic">أنت لا تستثمر في "تجربة"؛ أنت تستثمر في "نتيجة". ضماناتنا القانونية والتقنية تجعل خسارتك أمراً مستحيلاً.</p>
+                </div>
+                <div class="alpha-card">
+                    <div class="text-blue-500 mb-6 text-4xl"><i class="fa-solid fa-bolt-lightning"></i></div>
+                    <h3 class="text-2xl font-black mb-4 italic">سرعة الاستجابة العصبية</h3>
+                    <p class="text-gray-400 leading-relaxed italic">بينما يفكر منافسوك في الرد، يكون نظامنا قد قام بالبيع، التسليم، وجدولة الموعد القادم لعميلك.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-40 px-8 text-center bg-blue-600/[0.02] border-y border-white/5">
+        <div class="text-red-500 font-black mb-8 animate-pulse text-sm">تنبيه: متبقي 3 مقاعد فقط للانضمام إلى الدورة الحالية لعام 2026</div>
+        <h2 class="text-5xl md:text-[100px] font-black mb-12 leading-none">كن "النظام" <br>ولا تكن جزءاً منه.</h2>
+        <div class="flex flex-col items-center gap-8">
+            <a href="https://wa.me/905016640020" class="btn-premium px-20 py-8 text-3xl font-black">اتصل بالمؤسس مباشرة</a>
+            <div class="text-gray-600 en text-sm">Habbuşalpha Alpha-Logic Framework &copy; 2026</div>
+            <a href="tel:905016640020" class="en text-3xl font-bold hover:text-blue-500 transition">+90 501 664 00 20</a>
+        </div>
+    </section>
+
+    <footer class="py-12 text-center text-gray-800 text-[10px] en tracking-[0.6em] uppercase">
+        Dubai • Riyadh • Kahramanmaraş HQ
+    </footer>
+
+    <script>
+        const texts = {
+            ar: {
+                heroH: "لا تكتفِ بالتواجد الرقمي.. <br>امتلك نظاماً يعمل بالنيابة عنك",
+                heroP: "Habbuşalpha Systems هو المحرك السري خلف أسرع الشركات نمواً في الخليج. نحن نبني كيانات رقمية ذاتية الإدارة تضاعف أرباحك بعشرة أضعاف."
+            },
+            en: {
+                heroH: "Don't Just Be Digital.. <br>Own a System That Works For You",
+                heroP: "Habbuşalpha Systems is the secret engine behind the fastest-growing firms. We build self-managed digital entities that 10X your ROI."
+            }
+        };
+
+        function changeLang(lang) {
+            const html = document.getElementById('mainHtml');
+            html.setAttribute('dir', lang === 'ar' ? 'rtl' : 'ltr');
+            html.setAttribute('lang', lang);
+            document.getElementById('heroH').innerHTML = texts[lang].heroH;
+            document.getElementById('heroP').innerHTML = texts[lang].heroP;
+        }
+    </script>
+</body>
+</html>
